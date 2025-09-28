@@ -1,0 +1,59 @@
+{
+	"include": [
+		"eslint.config.ts",
+		"lint-staged.config.js",
+		"prettier.config.js",
+		"vite.config.ts",
+		"src/**/*.ts",
+		"bin/**/*.ts",
+		"tests/**/*.ts"
+	],
+	// Visit https://aka.ms/tsconfig to read more about this file
+	"compilerOptions": {
+		// Environment Settings
+		// See also https://aka.ms/tsconfig/module
+		"module": "nodenext",
+		"target": "esnext",
+		// File Layout
+		"rootDir": ".",
+		"outDir": "./dist",
+		"paths": {
+			"@/*": ["./*"]
+		},
+		// For nodejs:
+		"lib": [
+			"esnext"
+		],
+		// and npm install -D @types/node
+
+		// Other Outputs
+		"sourceMap": true,
+		"declaration": true,
+		"declarationMap": true,
+		// Stricter Typechecking Options
+		"noUncheckedIndexedAccess": true,
+		"exactOptionalPropertyTypes": true,
+		// Style Options
+		// "noImplicitReturns": true,
+		"noImplicitOverride": true,
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+		"noFallthroughCasesInSwitch": true,
+		"alwaysStrict": true,
+		"esModuleInterop": true,
+		"allowSyntheticDefaultImports": true,
+		// "noPropertyAccessFromIndexSignature": true,
+
+		// Recommended Options
+		"strict": true,
+		//    "jsx": "react-jsx",
+		"verbatimModuleSyntax": true,
+		"isolatedModules": true,
+		"allowJs": true,
+		"checkJs": true,
+		"noUncheckedSideEffectImports": true,
+		"moduleDetection": "force",
+		"skipLibCheck": true,
+		"moduleResolution": "nodenext"
+	}
+}
