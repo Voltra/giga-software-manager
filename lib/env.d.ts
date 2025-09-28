@@ -1,0 +1,7 @@
+interface ImportMetaEnv {
+	readonly npm_package_version: string;
+}
+
+interface ImportMeta {
+	readonly env: ImportMetaEnv;
+}

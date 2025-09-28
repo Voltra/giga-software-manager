@@ -27,12 +27,13 @@ export interface ProgramDefinition {
 	semver: string;
 
 	/**
+	 * @example [".config/"]
+	 * @default []
+	 */
+	userFiles?: string[];
+
+	/**
 	 * @default MergeMode.REPLACE
 	 */
 	mergeMode?: MergeMode;
-
-	/**
-	 * @example [".config/"]
-	 */
-	userFiles: string[];
 }

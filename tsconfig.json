@@ -1,24 +1,28 @@
 {
 	"include": [
-		"eslint.config.ts",
-		"lint-staged.config.js",
-		"prettier.config.js",
-		"vite.config.ts",
-		"src/**/*.ts",
+		"lib/**/*.ts",
 		"bin/**/*.ts",
 		"tests/**/*.ts"
+	],
+	"exclude": [
+		"dist/",
+		"types/"
 	],
 	// Visit https://aka.ms/tsconfig to read more about this file
 	"compilerOptions": {
 		// Environment Settings
 		// See also https://aka.ms/tsconfig/module
-		"module": "nodenext",
-		"target": "esnext",
+		"module": "ESNext",
+		"target": "ES2023",
+		"composite": true,
 		// File Layout
 		"rootDir": ".",
 		"outDir": "./dist",
+		"declarationDir": "./types",
 		"paths": {
-			"@/*": ["./*"]
+			"@/*": [
+				"./*"
+			]
 		},
 		// For nodejs:
 		"lib": [
@@ -43,17 +47,22 @@
 		"esModuleInterop": true,
 		"allowSyntheticDefaultImports": true,
 		// "noPropertyAccessFromIndexSignature": true,
-
+		"incremental": true,
+		"strictFunctionTypes": true,
+		"strictBindCallApply": true,
+		"useUnknownInCatchVariables": true,
+		"stripInternal": true,
 		// Recommended Options
 		"strict": true,
-		//    "jsx": "react-jsx",
+		"jsx": "react-jsx",
 		"verbatimModuleSyntax": true,
 		"isolatedModules": true,
 		"allowJs": true,
 		"checkJs": true,
 		"noUncheckedSideEffectImports": true,
+		"resolveJsonModule": true,
 		"moduleDetection": "force",
 		"skipLibCheck": true,
-		"moduleResolution": "nodenext"
+		"moduleResolution": "bundler"
 	}
 }
